@@ -32,5 +32,4 @@ English (professional) · Deutsch (B1, B2 in Vorbereitung)
 
 ### 📫 Get in touch
 
-- 📧 njunda.francis@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/francis-n-b35749bb/)
